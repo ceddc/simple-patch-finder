@@ -6,8 +6,22 @@
     <link>https://simplepatchfinder.ceddc.dev/</link>
     <atom:link href="https://simplepatchfinder.ceddc.dev/rss-security-critical.xml" rel="self" type="application/rss+xml" />
     <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub" />
-    <lastBuildDate>Tue, 24 Nov 2026 02:10:28 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 11:02:32 +0000</lastBuildDate>
     <language>en-us</language>
+    <item>
+      <title>ArcGIS Video Server Security 2026 Update 1 Patch (VS-121-P-1597)</title>
+      <link>https://simplepatchfinder.ceddc.dev/?pid=VS-121-P-1597&amp;pn=arcgis-video-server-security-2026-update-1-patch</link>
+      <guid isPermaLink="false">urn:simple-patch-finder:844d4ac93f8e3df21450bc34cebbdf3fc5d4ec09d6ffc606278bf77ef0bdd792</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Version: 12.1 | Criticality: Security | Release date: 12/14/2026 | Products: ArcGIS Enterprise, ArcGIS Video Server | Esri patch page: https://support.esri.com/en-us/patches-updates/2026/arcgis-video-server-security-2026-update-1-patch</description>
+    </item>
+    <item>
+      <title>ArcGIS Video Server Security 2026 Update 1 Patch (VS-122-P-1596)</title>
+      <link>https://simplepatchfinder.ceddc.dev/?pid=VS-122-P-1596&amp;pn=arcgis-video-server-security-2026-update-1-patch</link>
+      <guid isPermaLink="false">urn:simple-patch-finder:e42784181e84a076116cad2cb4a8c0330d0db568a6ee057da8391d223508ebcf</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Version: 12.2 | Criticality: Security | Release date: 12/14/2026 | Products: ArcGIS Enterprise, ArcGIS Video Server | Esri patch page: https://support.esri.com/en-us/patches-updates/2026/arcgis-video-server-security-2026-update-1-patch</description>
+    </item>
     <item>
       <title>ArcGIS Mission Server Security 2026 Update 1 Patch (MS-113-P-1582)</title>
       <link>https://simplepatchfinder.ceddc.dev/?pid=MS-113-P-1582&amp;pn=arcgis-mission-server-security-2026-update-1-patch</link>
@@ -343,20 +357,6 @@
       <guid isPermaLink="false">urn:simple-patch-finder:b9a76bd58df1d9fd47e12ccbff53afb2ca53432b410d9139a6c77ef49bf9d7cb</guid>
       <pubDate>Tue, 09 Dec 2025 00:00:00 +0000</pubDate>
       <description>Version: 10.9.1 | Criticality: Security | Release date: 12/09/2025 | Products: ArcGIS Enterprise, ArcGIS Server | Esri patch page: https://support.esri.com/en-us/patches-updates/2025/arcgis-server-security-2025-update-2-patch</description>
-    </item>
-    <item>
-      <title>ArcGIS Server Security 2025 Update 2 Patch (S-111-P-1357)</title>
-      <link>https://simplepatchfinder.ceddc.dev/?pid=S-111-P-1357&amp;pn=arcgis-server-security-2025-update-2-patch</link>
-      <guid isPermaLink="false">urn:simple-patch-finder:0fa1e09ecb20d255441d9a9a6de9c5899ed195a07d4ba6755175596e623c421f</guid>
-      <pubDate>Tue, 09 Dec 2025 00:00:00 +0000</pubDate>
-      <description>Version: 11.1 | Criticality: Security | Release date: 12/09/2025 | Products: ArcGIS Enterprise, ArcGIS Server | Esri patch page: https://support.esri.com/en-us/patches-updates/2025/arcgis-server-security-2025-update-2-patch</description>
-    </item>
-    <item>
-      <title>ArcGIS Server Security 2025 Update 2 Patch (S-113-P-1358)</title>
-      <link>https://simplepatchfinder.ceddc.dev/?pid=S-113-P-1358&amp;pn=arcgis-server-security-2025-update-2-patch</link>
-      <guid isPermaLink="false">urn:simple-patch-finder:51fd0394256a720c3b0136275cb1333b92ce660d81ae4ebce5a59a3979bc649f</guid>
-      <pubDate>Tue, 09 Dec 2025 00:00:00 +0000</pubDate>
-      <description>Version: 11.3 | Criticality: Security | Release date: 12/09/2025 | Products: ArcGIS Enterprise, ArcGIS Server | Esri patch page: https://support.esri.com/en-us/patches-updates/2025/arcgis-server-security-2025-update-2-patch</description>
     </item>
   </channel>
 </rss>

@@ -6,8 +6,29 @@
     <link>https://simplepatchfinder.ceddc.dev/</link>
     <atom:link href="https://simplepatchfinder.ceddc.dev/rss-enterprise.xml" rel="self" type="application/rss+xml" />
     <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub" />
-    <lastBuildDate>Tue, 01 Dec 2026 16:00:11 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 11:02:32 +0000</lastBuildDate>
     <language>en-us</language>
+    <item>
+      <title>ArcGIS Data Store 12.2 Upgrade and Reliability Patch (DS-122-P-1592)</title>
+      <link>https://simplepatchfinder.ceddc.dev/?pid=DS-122-P-1592&amp;pn=arcgis-data-store-12-2-upgrade-and-reliability-patch</link>
+      <guid isPermaLink="false">urn:simple-patch-finder:7498482d919accd14057edf34ef7a305c5a7dd9723ad97415b3795d6a72bec1f</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Version: 12.2 | Release date: 12/14/2026 | Products: ArcGIS Data Store, ArcGIS Enterprise | Esri patch page: https://support.esri.com/en-us/patches-updates/2026/arcgis-data-store-12-2-upgrade-and-reliability-patch</description>
+    </item>
+    <item>
+      <title>ArcGIS Video Server Security 2026 Update 1 Patch (VS-121-P-1597)</title>
+      <link>https://simplepatchfinder.ceddc.dev/?pid=VS-121-P-1597&amp;pn=arcgis-video-server-security-2026-update-1-patch</link>
+      <guid isPermaLink="false">urn:simple-patch-finder:844d4ac93f8e3df21450bc34cebbdf3fc5d4ec09d6ffc606278bf77ef0bdd792</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Version: 12.1 | Criticality: Security | Release date: 12/14/2026 | Products: ArcGIS Enterprise, ArcGIS Video Server | Esri patch page: https://support.esri.com/en-us/patches-updates/2026/arcgis-video-server-security-2026-update-1-patch</description>
+    </item>
+    <item>
+      <title>ArcGIS Video Server Security 2026 Update 1 Patch (VS-122-P-1596)</title>
+      <link>https://simplepatchfinder.ceddc.dev/?pid=VS-122-P-1596&amp;pn=arcgis-video-server-security-2026-update-1-patch</link>
+      <guid isPermaLink="false">urn:simple-patch-finder:e42784181e84a076116cad2cb4a8c0330d0db568a6ee057da8391d223508ebcf</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Version: 12.2 | Criticality: Security | Release date: 12/14/2026 | Products: ArcGIS Enterprise, ArcGIS Video Server | Esri patch page: https://support.esri.com/en-us/patches-updates/2026/arcgis-video-server-security-2026-update-1-patch</description>
+    </item>
     <item>
       <title>ArcGIS Server 12.1 Mosaic Dataset with Source Data in Cloud Storage Publishing Patch (S-121-P-1571)</title>
       <link>https://simplepatchfinder.ceddc.dev/?pid=S-121-P-1571&amp;pn=arcgis-server-12-1-mosaic-dataset-with-source-data-in-cloud-storage-publishing-patch</link>
@@ -336,27 +357,6 @@
       <guid isPermaLink="false">urn:simple-patch-finder:6e371bfe4c79b385ada2b9506af1b5c946c4d5377f1ed324401d14e5cf0384ab</guid>
       <pubDate>Wed, 10 Jun 2026 00:00:00 +0000</pubDate>
       <description>Version: 11.5 | Release date: 06/10/2026 | Products: ArcGIS Enterprise, Portal for ArcGIS | Esri patch page: https://support.esri.com/en-us/patches-updates/2026/portal-for-arcgis-11-5-web-editor-branch-versioning-licensing-patch</description>
-    </item>
-    <item>
-      <title>ArcGIS Server 11.5 ArcGIS Pipeline Referencing/ArcGIS Roads and Highways Patch 3 (S-115-P-1476)</title>
-      <link>https://simplepatchfinder.ceddc.dev/?pid=S-115-P-1476&amp;pn=arcgis-server-11-5-arcgis-pipeline-referencing-arcgis-roads-and-highways-patch-3</link>
-      <guid isPermaLink="false">urn:simple-patch-finder:df946178c509bd55ce3683d6647b48e02eedd39d84b8d3675b7c912d91445bcc</guid>
-      <pubDate>Tue, 09 Jun 2026 00:00:00 +0000</pubDate>
-      <description>Version: 11.5 | Release date: 06/09/2026 | Products: ArcGIS Enterprise, ArcGIS Server | Esri patch page: https://support.esri.com/en-us/patches-updates/2026/arcgis-server-11-5-arcgis-pipeline-referencing-arcgis-roads-and-highways-patch-3</description>
-    </item>
-    <item>
-      <title>Portal for ArcGIS Security 2026 Update 1 Patch (PFA-114-P-1449)</title>
-      <link>https://simplepatchfinder.ceddc.dev/?pid=PFA-114-P-1449&amp;pn=portal-for-arcgis-security-2026-update-1-patch</link>
-      <guid isPermaLink="false">urn:simple-patch-finder:16f2e0a231b223a0db58b0776abe18d0828ab43d156010819151282151e3f414</guid>
-      <pubDate>Thu, 04 Jun 2026 00:00:00 +0000</pubDate>
-      <description>Version: 11.4 | Criticality: Security | Release date: 06/04/2026 | Products: ArcGIS Enterprise, Portal for ArcGIS | Esri patch page: https://support.esri.com/en-us/patches-updates/2026/portal-for-arcgis-security-2026-update-1-patch</description>
-    </item>
-    <item>
-      <title>Portal for ArcGIS Security 2026 Update 1 Patch (PFA-115-P-1416D)</title>
-      <link>https://simplepatchfinder.ceddc.dev/?pid=PFA-115-P-1416D&amp;pn=portal-for-arcgis-security-2026-update-1-patch</link>
-      <guid isPermaLink="false">urn:simple-patch-finder:2de2f45d04d7dab3dcaa41f353c539275dc780f672416b842339ccef851a432b</guid>
-      <pubDate>Thu, 04 Jun 2026 00:00:00 +0000</pubDate>
-      <description>Version: 11.5 | Criticality: Security | Release date: 06/04/2026 | Products: ArcGIS Enterprise, Portal for ArcGIS | Esri patch page: https://support.esri.com/en-us/patches-updates/2026/portal-for-arcgis-security-2026-update-1-patch</description>
     </item>
   </channel>
 </rss>

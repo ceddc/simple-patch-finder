@@ -6,8 +6,15 @@
     <link>https://simplepatchfinder.ceddc.dev/</link>
     <atom:link href="https://simplepatchfinder.ceddc.dev/rss-security-critical.xml" rel="self" type="application/rss+xml" />
     <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub" />
-    <lastBuildDate>Tue, 15 Dec 2026 11:02:32 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 22:38:15 +0000</lastBuildDate>
     <language>en-us</language>
+    <item>
+      <title>ArcGIS Server Security 2026 Update 4 Supplemental Patch (S-122-P-1594)</title>
+      <link>https://simplepatchfinder.ceddc.dev/?pid=S-122-P-1594&amp;pn=arcgis-server-security-2026-update-4-supplemental-patch</link>
+      <guid isPermaLink="false">urn:simple-patch-finder:623e7abf7fbfe6c364669939a92de5409da99a6aa21e58b5fd7ea3fcc1ba0944</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Version: 12.2 | Criticality: Security | Release date: 12/21/2026 | Products: ArcGIS Enterprise, ArcGIS Server | Esri patch page: https://support.esri.com/en-us/patches-updates/2026/arcgis-server-security-2026-update-4-supplemental-patch</description>
+    </item>
     <item>
       <title>ArcGIS Video Server Security 2026 Update 1 Patch (VS-121-P-1597)</title>
       <link>https://simplepatchfinder.ceddc.dev/?pid=VS-121-P-1597&amp;pn=arcgis-video-server-security-2026-update-1-patch</link>
@@ -350,13 +357,6 @@
       <guid isPermaLink="false">urn:simple-patch-finder:bb69b12f7ea1d201d1dde97da828b60304d60da7a4e9be4870f974029edf4967</guid>
       <pubDate>Thu, 11 Dec 2025 00:00:00 +0000</pubDate>
       <description>Version: 11.4 | Criticality: Security | Release date: 12/11/2025 | Products: ArcGIS Enterprise, Portal for ArcGIS | Esri patch page: https://support.esri.com/en-us/patches-updates/2025/portal-for-arcgis-security-2025-update-3-patch</description>
-    </item>
-    <item>
-      <title>ArcGIS Server Security 2025 Update 2 Patch (S-1091-P-1355)</title>
-      <link>https://simplepatchfinder.ceddc.dev/?pid=S-1091-P-1355&amp;pn=arcgis-server-security-2025-update-2-patch</link>
-      <guid isPermaLink="false">urn:simple-patch-finder:b9a76bd58df1d9fd47e12ccbff53afb2ca53432b410d9139a6c77ef49bf9d7cb</guid>
-      <pubDate>Tue, 09 Dec 2025 00:00:00 +0000</pubDate>
-      <description>Version: 10.9.1 | Criticality: Security | Release date: 12/09/2025 | Products: ArcGIS Enterprise, ArcGIS Server | Esri patch page: https://support.esri.com/en-us/patches-updates/2025/arcgis-server-security-2025-update-2-patch</description>
     </item>
   </channel>
 </rss>

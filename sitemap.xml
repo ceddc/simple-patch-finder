@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://simplepatchfinder.ceddc.dev/</loc>
-    <lastmod>2026-12-19T05:05:41Z</lastmod>
+    <lastmod>2026-12-21T22:38:15Z</lastmod>
   </url>
   <url>
     <loc>https://simplepatchfinder.ceddc.dev/?p=arcgis-aviation-airports</loc>
@@ -141,6 +141,9 @@
   </url>
   <url>
     <loc>https://simplepatchfinder.ceddc.dev/?p=workflow-manager</loc>
+  </url>
+  <url>
+    <loc>https://simplepatchfinder.ceddc.dev/?pid=S-122-P-1594&amp;pn=arcgis-server-security-2026-update-4-supplemental-patch</loc>
   </url>
   <url>
     <loc>https://simplepatchfinder.ceddc.dev/?pid=QFE_VelocityEnterprise-12.2.3310&amp;pn=arcgis-velocity-for-arcgis-enterprise-12-2-patch-1-windows-linux</loc>
@@ -288,8 +291,5 @@
   </url>
   <url>
     <loc>https://simplepatchfinder.ceddc.dev/?pid=PFA-115-P-1488&amp;pn=portal-for-arcgis-security-2026-update-2-patch</loc>
-  </url>
-  <url>
-    <loc>https://simplepatchfinder.ceddc.dev/?pid=PFA-113-P-1487&amp;pn=portal-for-arcgis-security-2026-update-2-patch</loc>
   </url>
 </urlset>

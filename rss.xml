@@ -6,7 +6,7 @@
     <link>https://simplepatchfinder.ceddc.dev/</link>
     <atom:link href="https://simplepatchfinder.ceddc.dev/rss.xml" rel="self" type="application/rss+xml" />
     <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub" />
-    <lastBuildDate>Mon, 21 Dec 2026 22:38:15 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 20:39:05 +0000</lastBuildDate>
     <language>en-us</language>
     <item>
       <title>ArcGIS Server Security 2026 Update 4 Supplemental Patch (S-122-P-1594)</title>
@@ -21,13 +21,6 @@
       <guid isPermaLink="false">urn:simple-patch-finder:87db4d8427477502a2ce8cfd42f7ae6172d405e99354bb94efc37f981360f719</guid>
       <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
       <description>Version: 12.2 | Release date: 12/18/2026 | Products: ArcGIS Enterprise, ArcGIS Velocity | Esri patch page: https://support.esri.com/en-us/patches-updates/2026/arcgis-velocity-for-arcgis-enterprise-12-2-patch-1</description>
-    </item>
-    <item>
-      <title>Portal for ArcGIS 12.2 Upgrade Patch (PFA-122-P-1605)</title>
-      <link>https://simplepatchfinder.ceddc.dev/?pid=PFA-122-P-1605&amp;pn=portal-for-arcgis-12-2-upgrade-patch</link>
-      <guid isPermaLink="false">urn:simple-patch-finder:94bf2af5142d66c42c6a5c7d53f53fac651902ab170c85da66411b46bc2ce759</guid>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Version: 12.2 | Release date: 12/15/2026 | Products: ArcGIS Enterprise, Portal for ArcGIS | Esri patch page: https://support.esri.com/en-us/patches-updates/2026/portal-for-arcgis-12-2-upgrade-patch</description>
     </item>
     <item>
       <title>ArcGIS Data Store 12.2 Upgrade and Reliability Patch (DS-122-P-1592)</title>
@@ -357,6 +350,13 @@
       <guid isPermaLink="false">urn:simple-patch-finder:b42074470782e833241aac624ee1e8e7bdb35ad1f604e3202e2dffaf40528476</guid>
       <pubDate>Tue, 23 Jun 2026 00:00:00 +0000</pubDate>
       <description>Version: 11.5 | Criticality: Security | Release date: 06/23/2026 | Products: ArcGIS Enterprise, Portal for ArcGIS | Esri patch page: https://support.esri.com/en-us/patches-updates/2026/portal-for-arcgis-security-2026-update-2-patch</description>
+    </item>
+    <item>
+      <title>Portal for ArcGIS Security 2026 Update 2 Patch (PFA-120-P-1489)</title>
+      <link>https://simplepatchfinder.ceddc.dev/?pid=PFA-120-P-1489&amp;pn=portal-for-arcgis-security-2026-update-2-patch</link>
+      <guid isPermaLink="false">urn:simple-patch-finder:fe74974ba9456bbc9d29b0180c68fcf74c3f08df9da74d397b9e32cd145b3f04</guid>
+      <pubDate>Tue, 23 Jun 2026 00:00:00 +0000</pubDate>
+      <description>Version: 12.0 | Criticality: Security | Release date: 06/23/2026 | Products: ArcGIS Enterprise, Portal for ArcGIS | Esri patch page: https://support.esri.com/en-us/patches-updates/2026/portal-for-arcgis-security-2026-update-2-patch</description>
     </item>
   </channel>
 </rss>

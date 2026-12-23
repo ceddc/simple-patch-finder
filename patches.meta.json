@@ -1,7 +1,7 @@
 {
-  "bytes": 838013,
-  "checked_at_utc": "2026-12-23T13:43:24Z",
-  "patches_sha256": "74b2d7e110a9ba675300dd8f1a47ae43ff8ddb66f6d172145471d6ac74b5af25",
+  "bytes": 837329,
+  "checked_at_utc": "2026-12-23T20:39:05Z",
+  "patches_sha256": "928602c128fee79167357dd914a64fb145efa0b3b28e3729aa28ae1b8e8fb036",
   "source_url": "https://downloads.esri.com/patch_notification/patches.json",
-  "updated_at_utc": "2026-12-21T22:38:15Z"
+  "updated_at_utc": "2026-12-23T20:39:05Z"
 }
